@@ -1,0 +1,10 @@
+THIRD-PARTY ASSET & FONT NOTICES
+
+Code and project-original SVGs are MIT-licensed (`LICENSE`). Bundled third-party
+assets remain under their original licenses:
+
+- `apps/web/public/assets/bgm/cafe-bossa.mp3` — "Bossa Shop Theme" by `springyspringo` (OpenGameArt.org), CC-BY 3.0.
+- `apps/web/public/assets/bgm/cozy-lofi.ogg` and `apps/web/public/assets/sfx/*` — OpenGameArt.org & Kenney.nl, CC0 1.0.
+- Downloaded UI & furniture icons (`apps/web/public/assets/{ui,furniture}/`) — Iconify Fluent Emoji Flat, MIT License.
+- Project-original cat & furniture SVGs (`apps/web/public/assets/{cats,furniture}/`) — MIT License.
+- Vendored fonts (`apps/web/src/app/fonts/`) — Fredoka & M PLUS Rounded 1c, SIL OFL 1.1 (`apps/web/src/app/fonts/OFL.txt`).

@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #FFF8EE;
+  --color-cream-soft: #FFFDF9;
+  --color-oat: #F5E9D7;
+  --color-sakura: #F7B2BD;
+  --color-sakura-deep: #E88799;
+  --color-matcha: #8AB17D;
+  --color-matcha-deep: #658C59;
+  --color-walnut: #6B4423;
+  --color-walnut-light: #8B5E34;
+  --color-ink: #3B2820;
+  --color-ink-muted: #745B4E;
+  --color-honey: #F4C95D;
+  --color-wall-left-end: #F2DFCC;
+  --color-wall-right-start: #FFF7EE;
+  --color-wall-right-end: #EAD3BD;
+  --color-plank-line: #C9A884;
+  --color-wainscot-left: #D8B38E;
+  --color-wainscot-right: #CCA37C;
+  --color-star: #FFE8A3;
+  --color-slab-left: #C79A70;
+  --color-slab-right: #B1835A;
+  --color-valid-stroke: #4B7540;
+  --color-invalid-stroke: #B83B52;
+
+  --shadow-btn: 0 3px 0 #6B4423;
+  --shadow-btn-lg: 0 4px 0 #6B4423;
+  --shadow-btn-pressed: 0 2px 0 #6B4423;
+
+  --font-display: var(--font-fredoka), "M PLUS Rounded 1c", system-ui, sans-serif;
+  --font-sans: var(--font-mplus), system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+@keyframes mangaPop {
+  0% {
+    opacity: 0;
+    transform: translateY(8px) scale(0.86);
+  }
+  70% {
+    opacity: 1;
+    transform: translateY(-2px) scale(1.03);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes floatHeart {
+  0% {
+    opacity: 0;
+    transform: translateY(4px) scale(0.6);
+  }
+  20% {
+    opacity: 1;
+    transform: translateY(-8px) scale(1.05);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-42px) scale(0.85);
+  }
+}
+
+.animate-manga-pop {
+  animation: mangaPop 260ms cubic-bezier(0.22, 1.4, 0.36, 1) forwards;
+}
+
+.animate-float-heart {
+  animation: floatHeart 1.1s ease-out forwards;
+}

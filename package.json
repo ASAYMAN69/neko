@@ -1,0 +1,27 @@
+{
+  "name": "neko-ai",
+  "private": true,
+  "packageManager": "pnpm@12.4.1",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "test:integration": "corepack pnpm --filter @neko/db test:integration",
+    "lint": "eslint .",
+    "db:push": "corepack pnpm --filter @neko/db db:push",
+    "db:migrate": "corepack pnpm --filter @neko/db db:migrate",
+    "db:studio": "corepack pnpm --filter @neko/db db:studio",
+    "db:start": "bash scripts/db-start.sh",
+    "db:stop": "bash scripts/db-stop.sh"
+  },
+  "devDependencies": {
+    "eslint": "^9.22.0",
+    "turbo": "^2.5.0",
+    "typescript": "^5.8.2",
+    "typescript-eslint": "^8.26.1"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
